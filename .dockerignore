@@ -1,0 +1,15 @@
+.env
+.env.*
+.git
+.gitignore
+venv/
+__pycache__/
+*.pem
+*.png
+ssm-update.json
+infra/cdk.out/
+.github/
+infra/
+*.md
+.coverage
+api_discovery.json

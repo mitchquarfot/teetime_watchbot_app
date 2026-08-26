@@ -1,0 +1,116 @@
+courses:
+  - name: CommonGround Golf Course
+    type: teeitup
+    alias: commonground-golf-course
+    facility_id: 5275
+    course_id: "54f14d400c8ad60378b0382c"
+    url: https://commonground-golf-course.book.teeitup.com/
+    advance_booking_days: 7
+
+  - name: Plum Creek Golf Club
+    type: teeitup
+    alias: plum-creek-golf-club-3
+    facility_id: 4137
+    course_id: "54f14cc30c8ad60378b02d01"
+    url: https://plum-creek-golf-club-3.book.teeitup.com/
+    advance_booking_days: 7
+
+  - name: Red Hawk Ridge
+    type: cps
+    url: https://redhawkridge.cps.golf/onlineresweb/search-teetime
+    advance_booking_days: 7
+
+  - name: Fox Hollow Golf Course
+    type: membersports
+    club_id: 3703
+    course_id: 20589
+    group_id: 7
+    url: https://app.membersports.com/tee-times/3703/20589/0
+    advance_booking_days: 7
+
+  - name: Homestead Golf Course
+    type: membersports
+    club_id: 3807
+    course_id: 4902
+    group_id: 7
+    url: https://app.membersports.com/tee-times/3807/4902/0
+    advance_booking_days: 7
+
+  - name: City Park Golf Course
+    type: membersports
+    club_id: 3660
+    course_id: 4711
+    group_id: 1
+    url: https://app.membersports.com/tee-times/3660/4711/0
+    advance_booking_days: 7
+
+  - name: Kennedy Golf Course
+    type: membersports
+    club_id: 3629
+    course_id: 20573
+    group_id: 1
+    url: https://app.membersports.com/tee-times/3629/20573/1
+    advance_booking_days: 7
+
+  - name: Wellshire Golf Course
+    type: membersports
+    club_id: 3831
+    course_id: 4928
+    group_id: 1
+    url: https://app.membersports.com/tee-times/3831/4928/0
+    advance_booking_days: 7
+
+  - name: Willis Case Golf Course
+    type: membersports
+    club_id: 3833
+    course_id: 4932
+    group_id: 1
+    url: https://app.membersports.com/tee-times/3833/4932/0
+    advance_booking_days: 7
+
+  - name: Overland Park Golf Course
+    type: membersports
+    club_id: 3755
+    course_id: 4827
+    group_id: 1
+    url: https://app.membersports.com/tee-times/3755/4827/0
+    advance_booking_days: 7
+
+preferences:
+  days:
+    - saturday
+    - sunday
+  earliest_time: "06:30"
+  latest_time: "09:30"
+  preferred_time: "07:30"
+  players: [1, 2, 3, 4]
+  holes: 18
+  max_price: 999.00
+  min_score: 70
+  include_today: true
+
+advance_booking_days: 7
+
+notifications:
+  pushover:
+    enabled: true
+    priority: 1
+  sms:
+    enabled: false
+  email:
+    enabled: false
+
+state_path: /data/commonground-bot.sqlite3
+alert_cooldown_minutes: 1440
+alert_retry_minutes: 5
+state_ttl_days: 30
+
+scheduler:
+  drop_time: "00:00"
+  timezone: America/Denver
+  aggressive_window_minutes: 20
+  aggressive_interval_seconds: 15
+  background_interval_minutes: 10
+  course_timeout_seconds: 60
+  full_check_timeout_seconds: 180
+  max_concurrent_fetches: 4

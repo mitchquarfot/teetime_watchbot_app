@@ -1,0 +1,11 @@
+.env
+.env.*
+venv/
+__pycache__/
+*.pyc
+*.pem
+booking_state.png
+ssm-update.json
+infra/cdk.out/
+.coverage
+.pytest_cache/

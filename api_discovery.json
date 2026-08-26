@@ -1,0 +1,850 @@
+[
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "body_preview": null,
+    "request_headers": {
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/css/0f60afa5c824acd3.css",
+    "status": 200,
+    "content_type": "text/css; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/media/b957ea75a84b6ea7-s.p.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "body_preview": null,
+    "request_headers": {
+      "origin": "https://commonground-golf-course.book.teeitup.com",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/media/68180864d7f93f02-s.p.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "body_preview": null,
+    "request_headers": {
+      "origin": "https://commonground-golf-course.book.teeitup.com",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/css/178b745e165c4345.css",
+    "status": 200,
+    "content_type": "text/css; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/media/8888a3826f4a3af4-s.p.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "body_preview": null,
+    "request_headers": {
+      "origin": "https://commonground-golf-course.book.teeitup.com",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/media/6245472ced48d3be-s.p.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "body_preview": null,
+    "request_headers": {
+      "origin": "https://commonground-golf-course.book.teeitup.com",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/media/eafabf029ad39a43-s.p.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "body_preview": null,
+    "request_headers": {
+      "origin": "https://commonground-golf-course.book.teeitup.com",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/media/0484562807a97172-s.p.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "body_preview": null,
+    "request_headers": {
+      "origin": "https://commonground-golf-course.book.teeitup.com",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/4bd1b696-1c88c00269cf164c.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/webpack-15cfa47710933655.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://fonts.googleapis.com/icon?family=Material+Icons",
+    "status": 200,
+    "content_type": "text/css; charset=utf-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/255-f55603d925623c1f.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/main-app-d1e5c503935f9a8e.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/app/%5B%5B...slug%5D%5D/page-5d8f1d325f6e2d74.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/2626716e-2bca246bccf7d262.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/aaea2bcf-249992e88bbc5eab.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/fcfd22eb-a5722debc685b743.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/13b76428-c75990430d19f963.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/213-ed485c0d8009b437.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/338-05c3bc955b3f4669.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "status": 302,
+    "content_type": "",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/614-796a83fc8d171cb4.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/app/error-969f15671a252d55.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/app/layout-dca9bbd3ffd8a813.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/549-ac80297ebe71ffd6.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/main.js?",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "referer": ""
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/2f0b94e8.015daada98eb83e2.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/e582a965.eee3c33bad3ef7b1.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/4e6af11a.dad98b33e1100f43.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/ad2866b8.635304a38afc0b68.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/95c6284f.4247f8837d997e3f.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/164f4fb6.f39818931cb5384f.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/948.77812e2573ff4bf0.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/_next/static/chunks/656.ee006d573cd1fd85.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://commonground-golf-course.book.teeitup.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/b0a7532ac8ec/0.41248779290118864:1776100137:Lz5-XWsAkvWI-u5G8T-frkHDYiUJrri2HQv24aqlRVQ/9ebc2f086b7e6b7f",
+    "status": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "content-type": "text/plain;charset=UTF-8",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/teetimes?_rsc=1l1mm",
+    "status": 200,
+    "content_type": "text/x-component",
+    "body_preview": null,
+    "request_headers": {
+      "rsc": "1",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "next-router-prefetch": "1",
+      "next-router-state-tree": "%5B%22%22%2C%7B%22children%22%3A%5B%5B%22slug%22%2C%22%22%2C%22oc%22%5D%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D",
+      "next-url": "/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/course/info?_rsc=1l1mm",
+    "status": 200,
+    "content_type": "text/x-component",
+    "body_preview": null,
+    "request_headers": {
+      "rsc": "1",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "next-router-prefetch": "1",
+      "next-router-state-tree": "%5B%22%22%2C%7B%22children%22%3A%5B%5B%22slug%22%2C%22%22%2C%22oc%22%5D%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D",
+      "next-url": "/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://commonground-golf-course.book.teeitup.com/store?_rsc=1l1mm",
+    "status": 200,
+    "content_type": "text/x-component",
+    "body_preview": null,
+    "request_headers": {
+      "rsc": "1",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "next-router-prefetch": "1",
+      "next-router-state-tree": "%5B%22%22%2C%7B%22children%22%3A%5B%5B%22slug%22%2C%22%22%2C%22oc%22%5D%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D",
+      "next-url": "/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://phx-api-be-east-1b.kenna.io/facilities",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "body_preview": "[\n  {\n    \"id\": 5275,\n    \"courseId\": \"54f14d400c8ad60378b0382c\",\n    \"checkinInstructions\": \"\",\n    \"isSimulator\": false,\n    \"name\": \"CommonGround Golf Course\",\n    \"timeZone\": \"America/Denver\",\n    \"address\": \"10300 East Golfers Way, Aurora, CO 80010, US\",\n    \"locality\": \"Aurora\",\n    \"region\": \"CO\",\n    \"country\": \"US\",\n    \"location\": [\n      -104.881231,\n      39.72274\n    ],\n    \"currency\": \"USD\",\n    \"phone\": \"(303) 340-1520\",\n    \"email\": \"bpennymon@commongroundgc.com\",\n    \"description\": \"Designed by Tom Doak for the CGA, the name \\\"CommonGround\\\" was chosen not simply to name the golf course, but to declare a mission:\\n\\n\\\"To provide everyone in the state with a first-class environment in which to comfortably learn, enjoy, and support this amazing game and all that it offers.\\\"\",\n    \"policy\": \"\\nAdvanced Tee Time Cancellations \\u2013 If you need to cancel tee times that were booked using the Advanced Booking option, you are required to cancel these times prior to entering the seven-day booking period for standard tee times. Advanced tee times canceled within this seven-day window will be refunded the round fee but not the $20 Advanced Booking Fee.\\n\\nStandard Tee Time Cancellations and No Shows - In the event that you need to cancel your tee time reservation(s), we request that it be canceled at least 24 hours in advance as of your tee time. Tee times canceled within this 24 hour window will be refunded for the round minus a $20 No Show Fee. Any player who does not show up for a tee time forfeits all fees paid for their round(s) of golf. Annual Passholders who do not show up for their round will be charged the $20 No Show Fee.\",\n    \"image\": \"https://exddilid.cdn.imgeng.in/app/ttf/image/hdm/5275.jpg\"\n  }\n]",
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "x-be-alias": "commonground-golf-course",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&ae=g&en=page_view&dl=https%3A%2F%2Fcommonground-golf-course.book.teeitup.com%2F&scrsrc=www.googletagmanager.com&rnd=947650426.1776101272&dt=Tee%20Times&auid=2126753418.1776101272&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6490h1v9199481449za200zd9199481449xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115938465~115938468~117266401&apve=1&apvf=f&apvc=1&tft=1776101271696&tfd=2222",
+    "status": 200,
+    "content_type": "",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pubf40fc89aee3f2509bd73d0bca27e483d&dd-evp-origin-version=6.23.0&dd-evp-origin=browser&dd-request-id=113b4250-682f-470d-b53c-a2447dc180f0&batch_time=1776101271516&_dd.api=fetch-keepalive",
+    "status": 202,
+    "content_type": "application/json",
+    "body_preview": "{\n  \"request_id\": \"113b4250-682f-470d-b53c-a2447dc180f0\"\n}",
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "content-type": "text/plain;charset=UTF-8",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pubf40fc89aee3f2509bd73d0bca27e483d&dd-evp-origin-version=6.23.0&dd-evp-origin=browser&dd-request-id=b414bda7-0d19-4ef1-8e59-31666e1a07db&batch_time=1776101271516&_dd.api=fetch-keepalive",
+    "status": 202,
+    "content_type": "application/json",
+    "body_preview": "{\n  \"request_id\": \"b414bda7-0d19-4ef1-8e59-31666e1a07db\"\n}",
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "content-type": "text/plain;charset=UTF-8",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pubf40fc89aee3f2509bd73d0bca27e483d&dd-evp-origin-version=6.23.0&dd-evp-origin=browser&dd-request-id=e69b21cd-0b52-48bf-8444-616257fcf782&batch_time=1776101271514&_dd.api=fetch-keepalive",
+    "status": 202,
+    "content_type": "application/json",
+    "body_preview": "{\n  \"request_id\": \"e69b21cd-0b52-48bf-8444-616257fcf782\"\n}",
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "content-type": "text/plain;charset=UTF-8",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://phx-api-be-east-1b.kenna.io/memberships",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "body_preview": "[\n  {\n    \"facilityId\": 5275,\n    \"memberships\": []\n  }\n]",
+    "request_headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "6240906863950894045",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "x-datadog-trace-id": "7823999046330992204",
+      "traceparent": "00-00000000000000006c946dade78dc64c-569c27ba1e1713dd-01",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "x-be-alias": "commonground-golf-course",
+      "tracestate": "dd=s:1;o:rum",
+      "x-datadog-sampling-priority": "1"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://phx-api-be-east-1b.kenna.io/shopping-cart",
+    "status": 201,
+    "content_type": "application/json; charset=utf-8",
+    "body_preview": "{\n  \"alias\": \"commonground-golf-course\",\n  \"id\": \"e417e401-607a-4db6-992c-be45dad9414b\",\n  \"items\": []\n}",
+    "request_headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "4948839181058067057",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "x-datadog-trace-id": "11305729613623856847",
+      "traceparent": "00-00000000000000009ce6052eeaaa0ecf-44adcf03dd804a71-01",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "x-be-alias": "commonground-golf-course",
+      "tracestate": "dd=s:1;o:rum",
+      "x-datadog-sampling-priority": "1"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://phx-api-be-east-1b.kenna.io/gift-certificates?facilityIds%5B%5D=5275",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "body_preview": "[\n  {\n    \"id\": 36347,\n    \"name\": \"CommonGround Gift Cards\",\n    \"expiration\": \"4/13/2031\",\n    \"termsAndConditions\": \".\",\n    \"facilityId\": 5275\n  }\n]",
+    "request_headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "8239298082783881788",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "x-datadog-trace-id": "13131324193771296242",
+      "traceparent": "00-0000000000000000b63bd5c8103b15f2-7257ddf3dee3ea3c-01",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "x-be-alias": "commonground-golf-course",
+      "tracestate": "dd=s:1;o:rum",
+      "x-datadog-sampling-priority": "1"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8K9RPGM6TY&gtm=45je6490h1v9199493789z89199481449za20gzb9199481449zd9199481449&_p=1776101270408&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=293904442.1776101272&frm=0&pscdl=noapi&rcb=4&sr=1280x720&uaa=arm&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=macOS&uapv=26.4.0&uaw=0&ul=en-us&_s=3&tag_exp=0~115938465~115938469~117266400~117884344&sid=1776101271&sct=1&seg=0&dl=https%3A%2F%2Fcommonground-golf-course.book.teeitup.com%2F%3Fcourse%3D5275%26date%3D2026-04-13%26max%3D999999&dt=Tee%20Times&en=gtm.js&ep.url=https%3A%2F%2Fcommonground-golf-course.book.teeitup.com%2F&tfd=2518",
+    "status": 204,
+    "content_type": "text/plain",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8K9RPGM6TY&gtm=45je6490h1v9199493789z89199481449za20gzb9199481449zd9199481449&_p=1776101270408&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=293904442.1776101272&frm=0&pscdl=noapi&rcb=4&sr=1280x720&uaa=arm&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=macOS&uapv=26.4.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115938465~115938469~117266400~117884344&sid=1776101271&sct=1&seg=0&dl=https%3A%2F%2Fcommonground-golf-course.book.teeitup.com%2F%3Fcourse%3D5275%26date%3D2026-04-13%26max%3D999999&dt=Tee%20Times&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2494",
+    "status": 204,
+    "content_type": "text/plain",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8K9RPGM6TY&gtm=45je6490h1v9199493789za20gzb9199481449zd9199481449&_p=1776101270408&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=BAAAAAQ&are=1&cid=293904442.1776101272&frm=0&pscdl=noapi&rcb=4&sr=1280x720&uaa=arm&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=macOS&uapv=26.4.0&uaw=0&ul=en-us&_s=2&tag_exp=0~115938465~115938469~117266400~117884344&sid=1776101271&sct=1&seg=0&dl=https%3A%2F%2Fcommonground-golf-course.book.teeitup.com%2F%3Fcourse%3D5275%26date%3D2026-04-13%26max%3D999999&dt=Tee%20Times&en=page-initalized&ep.referrer=&ep.document-referrer=&ep.pageUrl=https%3A%2F%2Fcommonground-golf-course.book.teeitup.com%2F&ep.iframe_host=self_hosted&ep.parent_href=https%3A%2F%2Fcommonground-golf-course.book.teeitup.com%2F&_et=17&ep.document_referrer=&tfd=2515",
+    "status": 204,
+    "content_type": "text/plain",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://phx-api-be-east-1b.kenna.io/v2/tee-times?date=2026-04-13&facilityIds=5275&returnPromotedRates=true",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "body_preview": "[\n  {\n    \"dayInfo\": {\n      \"dawn\": \"2026-04-13T11:58:00.000Z\",\n      \"sunrise\": \"2026-04-13T12:26:00.000Z\",\n      \"sunset\": \"2026-04-14T01:33:00.000Z\",\n      \"dusk\": \"2026-04-14T02:03:00.000Z\"\n    },\n    \"teetimes\": [\n      {\n        \"courseId\": \"54f14d400c8ad60378b0382c\",\n        \"teetime\": \"2026-04-13T19:30:00.000Z\",\n        \"backNine\": false,\n        \"rates\": [\n          {\n            \"_id\": -579540249,\n            \"name\": \"18 Holes\",\n            \"externalId\": \"-579540249\",\n            \"allowedPlayers\": [\n              1,\n              2,\n              3\n            ],\n            \"holes\": 18,\n            \"icons\": [],\n            \"tags\": [\n              \"18\"\n            ],\n            \"golfnow\": {\n              \"TTTeeTimeId\": -579540249,\n              \"GolfCourseId\": 160225,\n              \"GolfFacilityId\": 5275\n            },\n            \"trade\": false,\n            \"acceptCreditCard\": false,\n            \"showAsHotDeal\": false,\n            \"isSimulator\": false,\n            \"dueOnlineWalking\": 0,\n            \"greenFeeWalking\": 9157,\n            \"transactionFees\": 0,\n            \"showTransactionFees\": false\n          },\n          {\n            \"_id\": -579540282,\n            \"name\": \"9 Holes\",\n            \"externalId\": \"-579540282\",\n            \"allowedPlayers\": [\n              1,\n              2,\n              3\n            ],\n            \"holes\": 9,\n            \"icons\": [],\n            \"tags\": [\n              \"9\"\n            ],\n            \"golfnow\": {\n              \"TTTeeTimeId\": -579540282,\n              \"GolfCourseId\": 160218,\n              \"GolfFacilityId\": 5275\n            },\n            \"trade\": false,\n            \"acceptCreditCard\": false,\n            \"showAsHotDeal\": false,\n            \"isSimulator\": false,\n            \"dueOnlineWalking\": 0,\n            \"greenFeeWalking\": 4627,\n            \"transactionFees\": 0,\n            \"showTransactionFees\": false\n          }\n        ],\n        \"bookedPlayers\": 1,\n        \"minPlayers\": 1,\n        \"maxPlayers\": 3,\n    ",
+    "request_headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "4653879836151042922",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "x-datadog-trace-id": "546705533280915725",
+      "traceparent": "00-0000000000000000079649c933f3110d-4095e70dbd22d36a-01",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "x-be-alias": "commonground-golf-course",
+      "tracestate": "dd=s:1;o:rum",
+      "x-datadog-sampling-priority": "1"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pubf40fc89aee3f2509bd73d0bca27e483d&dd-evp-origin-version=6.23.0&dd-evp-origin=browser&dd-request-id=941572f8-4db5-43dd-aca0-f9e500d1d3c0&batch_time=1776101272127&_dd.api=fetch-keepalive",
+    "status": 202,
+    "content_type": "application/json",
+    "body_preview": "{\n  \"request_id\": \"941572f8-4db5-43dd-aca0-f9e500d1d3c0\"\n}",
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "content-type": "text/plain;charset=UTF-8",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pubf40fc89aee3f2509bd73d0bca27e483d&dd-evp-origin-version=6.23.0&dd-evp-origin=browser&dd-request-id=cc78c3b2-9f6f-4fe4-8736-a54b1a2eabdb&batch_time=1776101272236&_dd.api=fetch-keepalive",
+    "status": 202,
+    "content_type": "application/json",
+    "body_preview": "{\n  \"request_id\": \"cc78c3b2-9f6f-4fe4-8736-a54b1a2eabdb\"\n}",
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "content-type": "text/plain;charset=UTF-8",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://phx-api-be-east-1b.kenna.io/course/54f14d400c8ad60378b0382c/tee-time/locks?localDate=2026-04-13",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "body_preview": null,
+    "request_headers": {
+      "x-datadog-origin": "rum",
+      "x-datadog-parent-id": "2239273412189210322",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "x-datadog-trace-id": "12925738780277496213",
+      "traceparent": "00-0000000000000000b36172efe9ee5995-1f137f4de083c6d2-01",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json, text/plain, */*",
+      "x-be-alias": "commonground-golf-course",
+      "tracestate": "dd=s:1;o:rum",
+      "x-datadog-sampling-priority": "1"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pubf40fc89aee3f2509bd73d0bca27e483d&dd-evp-origin-version=6.23.0&dd-evp-origin=browser&dd-request-id=7e356a01-f416-46f8-a547-d6d98b3dc385&batch_time=1776101272560&_dd.api=fetch-keepalive",
+    "status": 202,
+    "content_type": "application/json",
+    "body_preview": "{\n  \"request_id\": \"7e356a01-f416-46f8-a547-d6d98b3dc385\"\n}",
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "content-type": "text/plain;charset=UTF-8",
+      "sec-ch-ua-mobile": "?0"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8K9RPGM6TY&gtm=45je6490h1v9199493789za20gzb9199481449zd9199481449&_p=1776101270408&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=293904442.1776101272&frm=0&pscdl=noapi&rcb=4&sr=1280x720&uaa=arm&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=macOS&uapv=26.4.0&uaw=0&ul=en-us&_s=4&tag_exp=0~115938465~115938469~117266400~117884344&sid=1776101271&sct=1&seg=0&dl=https%3A%2F%2Fcommonground-golf-course.book.teeitup.com%2F%3Fcourse%3D5275%26date%3D2026-04-13%26max%3D999999&dt=Tee%20Times&en=scroll&epn.percent_scrolled=90&_et=3&tfd=7521",
+    "status": 204,
+    "content_type": "text/plain",
+    "body_preview": null,
+    "request_headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "https://commonground-golf-course.book.teeitup.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0"
+    }
+  }
+]

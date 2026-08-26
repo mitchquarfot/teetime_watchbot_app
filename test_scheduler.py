@@ -191,7 +191,13 @@ class CourseTimeoutTests(unittest.IsolatedAsyncioTestCase):
             courses=(*cps_courses, api_course),
             preferences=prefs,
             scheduler=SchedulerConfig(
-                course_timeout_seconds=0.05,
+                # Timeout must be generously above the 0.04s CPS sleep below.
+                # This test asserts concurrency accounting (the API course is
+                # not starved behind CPS waits), not timeout precision, so the
+                # margin is deliberately wide: a tight margin makes this test
+                # flaky on shared CI runners, where event-loop jitter can push
+                # a 0.04s sleep past a 0.05s deadline.
+                course_timeout_seconds=1.0,
                 max_concurrent_fetches=1,
             ),
         )

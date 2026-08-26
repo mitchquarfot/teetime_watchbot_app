@@ -1,5 +1,7 @@
 import asyncio
 import json
+from pathlib import Path
+
 from playwright.async_api import async_playwright
 
 captured = []
@@ -41,9 +43,10 @@ async def main():
                 print(f"  Body preview:\n{req['body_preview'][:1500]}")
             print()
 
-        with open("/Users/mquarfot/Code/commonground-bot/api_discovery.json", "w") as f:
+        output_path = Path(__file__).resolve().parent / "api_discovery.json"
+        with open(output_path, "w") as f:
             json.dump(captured, f, indent=2, default=str)
-        print("Full results saved to api_discovery.json")
+        print(f"Full results saved to {output_path}")
 
         await browser.close()
 
